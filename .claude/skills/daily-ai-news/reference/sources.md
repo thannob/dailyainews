@@ -1,62 +1,33 @@
-# Sources — 2026-11-26
+# Sources — 2026-11-29
 
-Generated: 2026-11-26 (Asia/Bangkok)
-Runtime: WEBFETCH_BLOCKED
-Freshness window: rolling 24h (Asia/Bangkok)
-Dedup against: articles/2026-11-25-brief.md (3 URLs loaded)
+Generated: 2026-11-29 (Asia/Bangkok)
+Runtime: WEBFETCH_BLOCKED (DNS resolution denied for example.com, techcrunch.com — all verification must rely on WebSearch snippets from trusted-sources domains)
+Freshness window: rolling 24h (Asia/Bangkok), i.e. 2026-11-28 ~07:00 to 2026-11-29 now
+Dedup against: articles/2026-11-28-brief.md (0 URLs loaded — yesterday's brief was itself an empty-day stub)
 
-1. **OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work**
-   - Publisher: TechCrunch
-   - URL: https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/
-   - Published: 2026-11-25
-   - FreshnessCheck: ✅ within last 24h via URL slug `/2026/11/25/` + corroborating coverage (bleepingcomputer, betanews) describing the same merge rolled out this week
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS (yesterday cited only `/2026/11/24/...` TechCrunch slugs)
-   - Verification: Tier 2 — WebSearch snippet from techcrunch.com (trusted-sources)
-   - Summary: OpenAI is folding the standalone "Work" experience back into ChatGPT, pooling Chat + Work + Codex usage onto a single token allowance starting December. Pro tiers see doubled allowances; the previously announced Pro 200 cut is reversed. Heavy users on lower tiers may hit limits sooner under the combined pool.
+## Selected stories
 
-2. **FCC approves SpaceX plan to put AI data centers in space**
-   - Publisher: TechCrunch
-   - URL: https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/
-   - Published: 2026-11-25
-   - FreshnessCheck: ✅ within last 24h via URL slug `/2026/11/25/` + aggregator roundup referencing today's "FCC gave conditional approval to SpaceX's plan for orbital AI data centers"
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet from techcrunch.com (trusted-sources)
-   - Summary: The FCC granted SpaceX's application (filed Jan 2026, up to ~1M satellite data-center nodes) conditional approval. Earlier reporting covered filing + comment period; this is the decision. Concerns over orbital debris and astronomy interference remain outstanding.
-
-3. **Anthropic's Dario Amodei calls accusations of surrendering human control to AI 'absurd'**
-   - Publisher: TechCrunch
-   - URL: https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/
-   - Published: 2026-11-25
-   - FreshnessCheck: ✅ within last 24h via URL slug `/2026/11/25/` + direct confirmation in TechCrunch search result
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet from techcrunch.com (trusted-sources)
-   - Summary: In a long X post, Amodei pushed back on OpenAI's Altman and Meta's Alexandr Wang after both accused Anthropic of wanting humans to cede control to AI. Amodei called the accusation absurd, flagged "vibes-based political positioning" from rivals, and drew a safety line at recursive self-improvement.
-
-4. **AI is straining America's open records systems**
-   - Publisher: MIT Technology Review
-   - URL: https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/
-   - Published: 2026-11-25
-   - FreshnessCheck: ✅ within last 24h via URL slug `/2026/11/25/` + corroborating "The Download" roundup on the same day
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet from technologyreview.com (trusted-sources)
-   - Summary: Venture-backed firms using AI to file public-records requests have pushed federal volumes to a record 1.7M requests. One firm sent up to 2,000 requests/day while building its dataset. California, Indiana, and Pennsylvania have moved to restrict bulk/scripted requests, risking collateral damage for journalists and researchers.
-
-5. **EA ใช้ AI คืนเสียง 'จอห์น มอตสัน' ตำนานผู้บรรยายผู้ล่วงลับ กลับสู่เกม FC 27**
-   - Publisher: The Standard
-   - URL: https://thestandard.co/ea-used-ai-to-bring-back-the-voice/
-   - Published: 2026-11-25
-   - FreshnessCheck: ✅ within last 24h — Thai search result explicitly dates the article "ข่าวลงวันที่ 25 พ.ย.", and EA's in-game Title Update 1.3.0 ships 26 พ.ย. 2026
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet from thestandard.co (trusted-sources)
-   - Summary: EA SPORTS จะคืนเสียงบรรยายของ จอห์น มอตสัน ผู้บรรยาย BBC ที่เสียชีวิตปี 2023 กลับเข้าเกม FC 27 โดยผสมไฟล์เสียงเก่า ~10 ปีกับเสียงที่สร้างใหม่ด้วย Generative AI ครอบครัวมอตสัน (ภรรยาและลูกชาย) ให้อนุญาตเรียบร้อย อัปเดต Title Update 1.3.0 เปิดใช้ 26 พ.ย.
+**0 stories passed both filters.** The 24h window overlaps with the US Thanksgiving holiday weekend (26–28 พ.ย. 2026), when trusted-source AI outlets, vendor blogs, and research labs pause publication. All material AI stories of November 2026 — Anthropic IPO pricing (18 พ.ย.), US BIS export curb on Southeast Asian AI chip destinations (17 พ.ย.), OpenAI GPT-6.2 Astra/Sol launch (17 พ.ย.), OpenAI local API inference in India (12 พ.ย.), Jensen Huang's resignation from Nvidia (12 พ.ย.), Fable 5.2 (9 พ.ย.) — all sit outside the rolling 24h window.
 
 ## Dropped
 
-- https://thestandard.co/jensen-huang-returns-nvidia-ceo/ — Filter A (>24h): main NVIDIA board announcement dated 2026-11-23, outside rolling 24h window
-- https://www.blognone.com/node/152246 — Filter A (>24h): Jensen Huang return-to-HQ story dated 2026-11-24
-- https://thestandard.co/bot-warns-ai-agent-cyber-attacks/ — Filter A (>24h): BOT Governor's warning dated 2026-11-19
-- https://thestandard.co/nsc-thailand-cyber-attacks-ai/ — Filter A (>24h): NSC briefing dated 2026-11-09
-- https://www.matichon.co.th/economy/news_5970978 — Filter A (>24h): Finance Permanent Secretary cyber-defense order dated ~2026-11-11
-- https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/ — Filter A (>24h): URL slug 2026-11-24
-- https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/ — Filter A (>24h): URL slug 2026-11-24
-- https://thestandard.co/anthropic-mythos-us-ban-ai/ — Filter A (>24h): underlying Mythos/Fable ban event dated June 2026; this page is a context piece, no fresh news hook in last 24h
+Every candidate surfaced during research was dropped by **Filter A (freshness)**. None had a confirmed trusted-source URL with a Nov 28 or Nov 29 2026 timestamp. Representative drops:
+
+- `https://www.anthropic.com/news/anthropic-prices-initial-public-offering` — Filter A (>24h): pricing announcement dated 18 พ.ย. 2026; the expected 20 พ.ย. closing event does not have a confirmed anthropic.com URL in search results, and the aggregator-newsletter mention of a 28 พ.ย. follow-on closing could not be corroborated by any trusted-source search result.
+- `https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/` — Filter A (>24h): dated 18 พ.ย. 2026.
+- `https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition` and `https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/` — Filter A (>24h): Jensen Huang resignation announcement is dated 12 พ.ย. 2026.
+- `https://blogs.nvidia.com/blog/nvidia-microsoft-ai-superfactories/` — Filter A (>24h): Microsoft Ignite partnership news dated 19 พ.ย. 2026.
+- `https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal` — not on trusted-sources list, and dated 17 พ.ย. 2026 anyway.
+- `https://blog.google/products-and-platforms/products/search/personal-intelligence-expansion/` — Filter A (>24h): dated March 2026.
+- `https://workspaceupdates.googleblog.com/2026/05/agent-tools-and-security-updates-for-workspace-developers.html` — Filter A (>24h): dated May 2026.
+- `https://research.google/blog/2026/` — latest Google Research posts dated 4 พ.ย. – 11 พ.ย. 2026 (Agile Deliberation; CKM risk profiling with wearables; Language Explorer; hypertension via wearables), all Filter A (>24h).
+- `https://developer.nvidia.com/blog/` — latest Technical Blog items dated 2–4 พ.ย. 2026, Filter A (>24h).
+- DeepSeek Math V2 news items (SCMP, officechai, Hugging Face) — this release is from 27 พ.ย. **2025** (one year ago), Filter A (>24h); the November 2026 refresh people often conflate with it is not in search results.
+- Thai-language outlets (Blognone, Beartai, Thairath, Bangkok Biz News) — latest AI coverage surfaced in search is from 10 พ.ย. – 17 พ.ย. 2026 at the newest; none within the 24h window.
+
+## Filter breakdown
+
+- Filter A failures: all candidates (every URL surfaced was dated ≥10 days before the window).
+- Filter B failures: 0 (YESTERDAYS_URLS was empty, so dedup never triggered).
+
+> Note: 0 items passed both filters this run. Of ~15 unique candidates seen across 20+ WebSearch queries spanning English and Thai trusted-source outlets, all 15 failed Filter A. Filter B was not a factor.
