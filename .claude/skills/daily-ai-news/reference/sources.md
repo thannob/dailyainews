@@ -1,33 +1,62 @@
-# Sources — 2026-11-29
+# Sources — 2026-11-30
 
-Generated: 2026-11-29 (Asia/Bangkok)
-Runtime: WEBFETCH_BLOCKED (DNS resolution denied for example.com, techcrunch.com — all verification must rely on WebSearch snippets from trusted-sources domains)
-Freshness window: rolling 24h (Asia/Bangkok), i.e. 2026-11-28 ~07:00 to 2026-11-29 now
-Dedup against: articles/2026-11-28-brief.md (0 URLs loaded — yesterday's brief was itself an empty-day stub)
+Generated: 2026-11-30 (Asia/Bangkok)
+Runtime: WEBFETCH_BLOCKED
+Freshness window: rolling 24h (Asia/Bangkok)
+Dedup against: articles/2026-11-29-brief.md (0 URLs loaded — yesterday was an empty-day stub)
 
-## Selected stories
+1. **AI ไม่ได้แย่งงานแต่ช่วยสร้างงาน (Gartner forecast: AI nets +1.7M jobs by 2030)**
+   - Publisher: Thairath
+   - URL: https://www.thairath.co.th/newspaper/2975281
+   - Published: 30 พฤศจิกายน 2569 (ฉบับหนังสือพิมพ์ 04:19 น.)
+   - FreshnessCheck: ✅ within last 24h — Thairath print-edition companion ID 2975276 titled "บุคคลในข่าว 30 พฤศจิกายน 2569" confirms same-day print cycle; snippet confirms 04:19 Thai time publication on 30 Nov.
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS (yesterday was an empty-day stub, zero URLs loaded)
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Thairath print column reports Gartner forecast: through 2030 (2573 BE), AI creates ~10.6M new jobs globally vs 8.9M roles disappearing, net ~+1.7M; piece argues AI is adding to employment rather than replacing workers.
 
-**0 stories passed both filters.** The 24h window overlaps with the US Thanksgiving holiday weekend (26–28 พ.ย. 2026), when trusted-source AI outlets, vendor blogs, and research labs pause publication. All material AI stories of November 2026 — Anthropic IPO pricing (18 พ.ย.), US BIS export curb on Southeast Asian AI chip destinations (17 พ.ย.), OpenAI GPT-6.2 Astra/Sol launch (17 พ.ย.), OpenAI local API inference in India (12 พ.ย.), Jensen Huang's resignation from Nvidia (12 พ.ย.), Fable 5.2 (9 พ.ย.) — all sit outside the rolling 24h window.
+2. **Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM**
+   - Publisher: Blognone
+   - URL: https://www.blognone.com/node/152270
+   - Published: 29 พฤศจิกายน 2569
+   - FreshnessCheck: ✅ within last 24h via snippet dating "ลงวันที่ 29 พฤศจิกายน 2026"; Blognone node sequence 152269–152274 all from 28–29 Nov.
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Instagram added an in-DM entry point for Meta's Muse AI agent, letting users call Muse on tasks tied to their Instagram account (e.g. booking a restaurant from a post link, summarizing videos). Feature limited to countries where Muse is live — in Asia currently Singapore and Japan.
+
+3. **เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green**
+   - Publisher: Blognone
+   - URL: https://www.blognone.com/node/152274
+   - Published: 29 พฤศจิกายน 2569
+   - FreshnessCheck: ✅ within last 24h — Blognone node 152274 dated 29 Nov 2026 per search summary.
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Microsoft announced Microsoft Perception at Ignite 2026 — a cybersecurity platform targeted at the agentic AI era, organizing defense into three teams (Red / Blue / Green). Launched from an earlier "Project Perception" pilot into general availability.
+
+4. **Whatever you do with AI, don't use it to secretly record your dates**
+   - Publisher: TechCrunch
+   - URL: https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
+   - Published: November 29, 2026
+   - FreshnessCheck: ✅ within last 24h — URL slug `/2026/11/29/` and snippet both confirm Nov 29 publication (1 day ago from 2026-11-30 Asia/Bangkok).
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: TechCrunch report on a man who used the AI transcription app Granola to secretly record dates, then fed the transcripts to Claude to produce a "post-date intelligence report" — a case study in AI-enabled surveillance of intimate conversations.
+
+5. **TechCrunch Mobility: Uber and Nuro enter Waymo's turf**
+   - Publisher: TechCrunch
+   - URL: https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/
+   - Published: November 29, 2026
+   - FreshnessCheck: ✅ within last 24h — URL slug `/2026/11/29/` confirms Nov 29 publication.
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Uber and Nuro have begun road testing driverless Lucid Gravity SUVs, starting with "a couple dozen" vehicles and expanding to hundreds when the commercial robotaxi service launches next year — direct competition with Waymo on its home turf.
 
 ## Dropped
 
-Every candidate surfaced during research was dropped by **Filter A (freshness)**. None had a confirmed trusted-source URL with a Nov 28 or Nov 29 2026 timestamp. Representative drops:
+- https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ — Filter A (>24h): "URL slug /2026/11/23/ is 7 days old"
+- https://techcrunch.com/2026/11/28/... (Anthropic Claude sabotage denial coverage, URL unconfirmed) — Filter A (>24h): "/2026/11/28/ is 2 days old"
+- https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html — Filter A (>24h, 10 days); also CNBC not on trusted-sources allow-list
+- https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/ — Filter A (>24h, 18 days)
+- https://explainx.ai/blog/claude-ai-training-opt-out-toggle-missing-claimed-vs-verified-november-2026 — Not on trusted-sources allow-list; Nov 28 Hacker-News-derived aggregator
+- https://www.bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai — Filter A (>24h, 3 days)
 
-- `https://www.anthropic.com/news/anthropic-prices-initial-public-offering` — Filter A (>24h): pricing announcement dated 18 พ.ย. 2026; the expected 20 พ.ย. closing event does not have a confirmed anthropic.com URL in search results, and the aggregator-newsletter mention of a 28 พ.ย. follow-on closing could not be corroborated by any trusted-source search result.
-- `https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/` — Filter A (>24h): dated 18 พ.ย. 2026.
-- `https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition` and `https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/` — Filter A (>24h): Jensen Huang resignation announcement is dated 12 พ.ย. 2026.
-- `https://blogs.nvidia.com/blog/nvidia-microsoft-ai-superfactories/` — Filter A (>24h): Microsoft Ignite partnership news dated 19 พ.ย. 2026.
-- `https://aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal` — not on trusted-sources list, and dated 17 พ.ย. 2026 anyway.
-- `https://blog.google/products-and-platforms/products/search/personal-intelligence-expansion/` — Filter A (>24h): dated March 2026.
-- `https://workspaceupdates.googleblog.com/2026/05/agent-tools-and-security-updates-for-workspace-developers.html` — Filter A (>24h): dated May 2026.
-- `https://research.google/blog/2026/` — latest Google Research posts dated 4 พ.ย. – 11 พ.ย. 2026 (Agile Deliberation; CKM risk profiling with wearables; Language Explorer; hypertension via wearables), all Filter A (>24h).
-- `https://developer.nvidia.com/blog/` — latest Technical Blog items dated 2–4 พ.ย. 2026, Filter A (>24h).
-- DeepSeek Math V2 news items (SCMP, officechai, Hugging Face) — this release is from 27 พ.ย. **2025** (one year ago), Filter A (>24h); the November 2026 refresh people often conflate with it is not in search results.
-- Thai-language outlets (Blognone, Beartai, Thairath, Bangkok Biz News) — latest AI coverage surfaced in search is from 10 พ.ย. – 17 พ.ย. 2026 at the newest; none within the 24h window.
-
-## Filter breakdown
-
-- Filter A failures: all candidates (every URL surfaced was dated ≥10 days before the window).
-- Filter B failures: 0 (YESTERDAYS_URLS was empty, so dedup never triggered).
-
-> Note: 0 items passed both filters this run. Of ~15 unique candidates seen across 20+ WebSearch queries spanning English and Thai trusted-source outlets, all 15 failed Filter A. Filter B was not a factor.
+> Note: 5 items passed both filters this run. Of ~15 reviewed candidates, ~9 failed Filter A (outside 24h window), 0 failed Filter B (yesterday had empty URL set).
