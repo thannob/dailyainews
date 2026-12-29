@@ -1,28 +1,20 @@
-# Sources — 2026-11-28
+# Sources — 2026-12-29
 
-Generated: 2026-11-28 (Asia/Bangkok)
+Generated: 2026-12-29 (Asia/Bangkok)
 Runtime: WEBFETCH_BLOCKED
 Freshness window: rolling 24h (Asia/Bangkok)
-Dedup against: articles/2026-11-27-brief.md (1 URL loaded)
+Dedup against: articles/2026-12-28-brief.md (0 URLs loaded — file not found, this is the first run of this run-stretch)
 
-**Result: 0 stories passed both filters.**
+_No stories passed both filters._
 
-## Dropped (all candidates — Filter A: >24h old)
+## Dropped
 
-- https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition — Filter A (>24h): "Jensen Huang resignation announced 2026-11-12, 16 days old"
-- https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/ — Filter A (>24h): "Anthropic IPO priced 2026-11-18, 10 days old"
-- (reports of Nvidia halting H200 shipments to China) — Filter A (>24h): "Nvidia Q3 earnings call 2026-11-17/18, 10 days old"
-- (reports of OpenAI GPT-6.2 Astra/Sol launch) — Filter A (>24h): "launched 2026-11-17, 11 days old"
-- (reports of Anthropic Claude Fable 5.2 / Mythos 5.2) — Filter A (>24h): "launched 2026-11-09, 19 days old"
-- (reports of Google Gemini 4 Carbon) — Filter A (>24h): "announced 2026-11-10 (per edgex.exchange, uncorroborated), 18 days old regardless"
-- (reports of Microsoft ARTEX / Storm-0940 disclosure) — Filter A (>24h): "Microsoft advisory 2026-10-21, outside window"
+- https://www.foxnews.com/live-news/anthropic-ai-models-lie-cheat-mislead-study-12-23-26.amp — Filter A (>24h): URL slug "12-23-26" is 6 days old
+- https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26.amp — Filter A (>24h): URL slug "12-24-26" is 5 days old
+- https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp — Filter A (>24h): URL slug "12-21-26" is 8 days old
+- https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp — Filter A (>24h): URL slug "12-16-26" is 13 days old; also foxnews.com is not on trusted-sources.md
+- https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/ — Filter A (>24h): snippet dated Dec 1, 2026 (GTC Washington D.C.)
+- https://www.infotech.com/research/big-5-ai-vendor-roundup-week-of-december-14-2026 — Filter A (>24h): week-of Dec 14; also infotech.com not on trusted-sources.md
+- https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea — Filter A (>24h): URL slug 2026/12/02 is 27 days old; also axios.com not on trusted-sources.md
 
-No candidate surfaced with a WebSearch-snippet timestamp inside the rolling 24h window from any trusted-source domain in `reference/trusted-sources.md`. Several daily aggregators that cover 2026-11-27 (aiagentsdirectory.com, theneuron.ai digest, samonai.substack.com, zeno.fm) are NOT on the trusted-source allow-list, so they could not seed verified citations.
-
-## Context — why the window is empty
-
-- **Thanksgiving / Black Friday week in the US** (Thu 2026-11-27 Thanksgiving Day, Fri 2026-11-28 Black Friday). Multiple daily AI newsletters confirmed a publishing break from Wed 2026-11-26 through Fri 2026-11-28.
-- All top November 2026 AI headlines happened earlier in the month (Nov 9 → Nov 18) and are now outside the 24h window.
-- Filter B (dedup against yesterday's single URL `techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/`) was never engaged because no candidate passed Filter A first.
-
-> Note: 0 items passed both filters this run. Of ~7 candidates evaluated, 7 failed Filter A, 0 failed Filter B.
+> Note: 0 items passed both filters this run. Of 7+ candidates surfaced across multiple WebSearch queries, all failed Filter A (none had snippets or URL slugs resolving to within the last 24h in Asia/Bangkok). Filter B did not contribute (yesterday's brief was not found; the dedup set was empty). Runtime was WEBFETCH_BLOCKED, so verification was limited to WebSearch snippets.
