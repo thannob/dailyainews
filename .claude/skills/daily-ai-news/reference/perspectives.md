@@ -1,31 +1,31 @@
-# Perspectives — 2026-11-30
+# Perspectives — 2027-01-01
 
-## 1. Gartner: AI สร้างงานสุทธิ +1.7 ล้านตำแหน่งภายในปี 2030
+## 1. AI is coming up with math that even experts find strange
 
-**อาจารย์ (มหาวิทยาลัย):** ตัวเลข net +1.7M ฟังดูน่ายินดี แต่สิ่งที่นักเรียนต้องเห็นคือการเปลี่ยนตัวของสองกลุ่ม — งาน 8.9M ที่หายไปไม่ใช่กลุ่มเดียวกับ 10.6M ที่เกิดใหม่ การเปลี่ยนผ่านจึงต้องการ reskilling ขนาดใหญ่ ไม่ใช่ความสบายใจ
-**ผู้เชี่ยวชาญด้าน AI:** Gartner พยากรณ์แบบ net number มักซ่อน variance รายอุตสาหกรรมที่สูงมาก งาน routine clerical/support จะถูกตัดก่อน ขณะที่ AI-adjacent roles (data engineering, model ops, RAG platform) โตเร็ว ตัวเลขรวมจึงไม่บอกว่าใครได้ใครเสีย
-**โปรแกรมเมอร์มืออาชีพ:** สำหรับโปรแกรมเมอร์ ตัวเลขนี้แปลเป็นแรงกดดันให้ย้ายขึ้นไปทำงาน higher-leverage — review/architect/agent orchestration — เพราะ coding ระดับ CRUD จะถูกบีบมาร์จิ้นด้วย coding agents ที่เพิ่งออกมารัวๆ ในเดือนนี้
+**อาจารย์ (มหาวิทยาลัย):** น่าจะเป็นโอกาสชวนนักศึกษาตั้งคำถามว่า "พิสูจน์ได้" กับ "เข้าใจได้" ไม่ใช่เรื่องเดียวกัน — ถ้า AI ค้นพบผลทางคณิตศาสตร์ที่มนุษย์ยังตามไม่ทัน การสอนเรื่องการตรวจสอบพิสูจน์ (proof verification) และเกณฑ์ของ peer review จะสำคัญกว่าเดิมมาก
+**ผู้เชี่ยวชาญด้าน AI:** สิ่งที่ใหม่จริงคือการปล่อย agent ให้ค้นหาเชิงเปิดเป็นเดือน ๆ ไม่ใช่แค่ตอบเป็น prompt เดียว แต่ก็ต้องระวังที่ Steven Johnson ทัก — output ส่วนใหญ่อาจเป็นการผสมงานเก่ามากกว่า idea ใหม่ และการประเมินต้องแยกให้ออก
+**โปรแกรมเมอร์มืออาชีพ:** ตอนนี้ยังไม่กระทบงานรายวัน แต่เป็นสัญญาณว่า model ที่ "คิดนานต่อปัญหา" จะกลายเป็นเครื่องมือมาตรฐาน คนทำงานเชิงวิจัย/R&D ควรเริ่มหาประสบการณ์รันงาน long-horizon บน API ของตัวเองบ้าง
 
-## 2. Meta เปิด Muse ใน Instagram DM
+## 2. The AI graveyard: a running list of projects and startups that didn't make it
 
-**อาจารย์ (มหาวิทยาลัย):** กรณีศึกษาที่ดีของการเอา AI agent ไปวางใน consumer surface ที่มีผู้ใช้หลักร้อยล้าน — คำถามเชิงจริยธรรมคือ consent จะ granular ขนาดไหน เมื่อ DM เป็น private space ของผู้ใช้
-**ผู้เชี่ยวชาญด้าน AI:** scope กว้าง (จองร้าน สรุปวิดีโอ อ่าน link จากโพสต์) แต่ยังจำกัดในไม่กี่ประเทศ (SG, JP ในเอเชีย) หมายความว่า Meta ยังทดสอบ guardrails กับ data-protection regime หลายประเภทก่อนปล่อยทั่วโลก การไทยยังไม่มีคือสัญญาณว่า compliance review ยังไม่ผ่าน
-**โปรแกรมเมอร์มืออาชีพ:** API/connector ที่ให้ผู้ใช้เรียก agent จาก messaging surface ที่คนใช้ทุกวันเป็นรูปแบบที่คู่แข่ง (WhatsApp, LINE, Telegram) จะต้องตามภายในไตรมาสหน้า นักพัฒนาควรเริ่มคิด UX สำหรับ agent-in-chat แทนที่จะเป็น agent-in-browser
+**อาจารย์ (มหาวิทยาลัย):** เป็นกรณีศึกษาชั้นดีสำหรับวิชา entrepreneurship หรือ tech business — นักศึกษาเห็นจริง ๆ ว่า "ได้ทุน $100M" ไม่แปลว่า product/market fit หรือจะอยู่รอด 2 ปี
+**ผู้เชี่ยวชาญด้าน AI:** AI app builder ประเภท vibe-coding กำลังถูกกรอง — ของที่ไม่มี moat นอกจาก wrapper รอบ LLM ของคนอื่นกำลังตายลง ความจริงนี้สะท้อนว่าค่าของชั้น orchestration/data/workflow สำคัญกว่าตัวโมเดลดิบที่ราคาลงเรื่อย ๆ
+**โปรแกรมเมอร์มืออาชีพ:** ถ้าทีมพึ่ง vendor ตัวเล็กเป็นทางหลัก ควรมี exit plan และ data portability ไว้ตั้งแต่วันแรก การที่ ChatGPT Classic ก็จะปิดในเดือน ม.ค. 2570 ย้ำว่าแม้แต่ของบริษัทใหญ่ก็มีวันเกษียณ เขียนโค้ดให้ swap model ได้ง่าย
 
-## 3. Microsoft Perception: โครงสร้างความปลอดภัยยุค Agent
+## 3. Nearly 190 new unicorns were minted in 2026 — here they are
 
-**อาจารย์ (มหาวิทยาลัย):** การแบ่งทีมเป็น Red/Blue/Green สื่อว่าโมเดลความปลอดภัยเดิม (Red vs Blue) ไม่พอสำหรับ agent ที่ตัดสินใจเอง — ต้องเพิ่ม Green (ทีมออกแบบ policy/alignment) เป็นเสาที่สาม เหมาะใช้สอนหัวข้อ AI safety governance
-**ผู้เชี่ยวชาญด้าน AI:** คำว่า "ยุค Agent" มีความเสี่ยงที่ไม่เหมือน non-agent LLM: prompt injection, tool misuse, data exfiltration ข้าม tenant Microsoft กำลัง productize สิ่งที่ Anthropic/Google ยังเก็บไว้ในทีมวิจัย — เป็น bet ว่า CISO จะยอมจ่ายเพื่อซื้อ guardrail
-**โปรแกรมเมอร์มืออาชีพ:** ถ้าทีมใช้ Microsoft 365 Copilot หรือ Azure AI อยู่แล้ว การเปิด GA ของ Perception แปลว่ามีตัวเลือก audit log + threat detection สำหรับ agentic workflow แบบ out-of-box แทนการเขียน custom guardrail บน OpenTelemetry
+**อาจารย์ (มหาวิทยาลัย):** ตัวเลข unicorn เกือบ 190 ตัวต่อปีอาจดูน่าตื่นเต้น แต่ควรสอนให้มองควบคู่กับ cycle ของ AI graveyard ในข่าวข้อ 2 — valuation ไม่ใช่ตัวชี้วัดคุณค่าระยะยาว ควรย้อนดู post-mortem ของยุค dot-com
+**ผู้เชี่ยวชาญด้าน AI:** บริษัทอย่าง AfterQuery ($3.2B) และ River AI ($5B) ยืนยันทิศทางว่า data-labeling/RLHF และ vertical AI ยังเป็นพื้นที่ที่ทุนไหลเข้ามาก — แต่ downstream ของการประเมิน model ใหม่ ๆ ความต้องการข้อมูลคุณภาพสูงจะเข้ม ไม่ใช่ลด
+**โปรแกรมเมอร์มืออาชีพ:** สำหรับคนหางาน นี่คือตลาดที่ยังจ้างอยู่ — แต่ต้องอ่าน cap table และ runway ให้เป็น เพราะ unicorn ปี 2026 หลายตัวจะอยู่ใน graveyard ปี 2028
 
-## 4. Granola + Claude ถูกใช้แอบอัดคู่เดต
+## 4. The next wave of fusion power startups promise to do it cheaper and faster
 
-**อาจารย์ (มหาวิทยาลัย):** ตัวอย่างชัดเจนของ dual-use — ตัวเครื่องมือออกแบบมาเพื่อ meeting notes แต่ผู้ใช้เอาไปใช้แอบบันทึกคู่เดต พร้อม prompt Claude ให้ทำ "post-date intelligence report" ควรยกเป็น case ในวิชา computing ethics
-**ผู้เชี่ยวชาญด้าน AI:** นี่คือปัญหา downstream misuse ที่ model provider จัดการยาก — ตัว transcript ไม่ผิด ตัว LLM analysis ไม่ผิด แต่ consent ของอีกฝ่ายผิด LLM safety filter จับ pattern นี้ยากมากเพราะดูเหมือน legitimate meeting summary
-**โปรแกรมเมอร์มืออาชีพ:** สำหรับผู้สร้าง transcription app สัญญาณชัดว่าควรเพิ่ม consent flow ชัดเจน + notification ให้ผู้ที่ถูกบันทึกรู้ มิฉะนั้นจะโดนกฎหมาย two-party consent (เช่น ในแคลิฟอร์เนีย) ตามทันไม่ช้าก็เร็ว
+**อาจารย์ (มหาวิทยาลัย):** กรณีของ Cambridge Heavy Industries ที่รัน 50–80 การทดลองต่อวันบนอุปกรณ์ขนาดโต๊ะทำงาน คือตัวอย่างที่สอนเรื่อง "AI เร่ง scientific method" ได้ชัด — iteration loop สั้นลง พื้นที่ที่สอนเรื่อง design of experiments จะได้รับประโยชน์
+**ผู้เชี่ยวชาญด้าน AI:** สิ่งที่ AI ช่วยใน fusion ไม่ใช่การค้นพบฟิสิกส์ใหม่ แต่คือการ optimize พารามิเตอร์หลายสิบตัวแบบที่มนุษย์ตั้งแต่ละรันเองไม่ทัน — นี่คือรูปแบบเดียวกับที่ใช้ใน drug discovery และ materials science
+**โปรแกรมเมอร์มืออาชีพ:** patterns ของ loop "simulate → measure → update model" แบบที่ fusion lab ใช้ ย้ายมาใช้กับ software engineering ได้ — เช่น auto-tuning CI pipelines หรือ auto-selection ของ hyperparameters ใน ML ops
 
-## 5. Uber + Nuro เริ่มวิ่ง Lucid Gravity ไร้คนขับ ชนสนาม Waymo
+## 5. "อนุทิน" บอกเห็นแล้วจะเป็นลม ภาพ AI ตั้งด่านก่อนขึ้นทางด่วน
 
-**อาจารย์ (มหาวิทยาลัย):** การเข้ามาของผู้เล่นที่สามในตลาด robotaxi เปลี่ยนโจทย์การสอน economics ของ autonomous vehicle — ไม่ใช่ winner-takes-all แล้ว เป็นการแข่งขันในพื้นที่เฉพาะเมืองและกลยุทธ์ fleet
-**ผู้เชี่ยวชาญด้าน AI:** Uber+Nuro ใช้โมเดลคนละแบบจาก Waymo — Uber คือ ride-hailing network, Nuro คือ autonomy stack ที่ชำนาญ delivery การขยายไป passenger service กับ Lucid Gravity (รถ premium EV) เป็นการทดสอบว่า autonomy ที่ฝึกบน low-speed delivery ย้ายมา city-speed passenger ได้ดีแค่ไหน
-**โปรแกรมเมอร์มืออาชีพ:** สำหรับทีม ML/robotics การที่ "a couple dozen" ขยายเป็น "hundreds" ปีหน้า คือสัญญาณว่า simulation→real gap ของ Nuro ยอมรับได้แล้ว อย่างไรก็ตาม edge case density เพิ่มเมื่อ fleet โตขึ้น — ทีม validation/safety engineering ควรเตรียมเครื่องมือ regression test สำหรับ driving policy
+**อาจารย์ (มหาวิทยาลัย):** กรณีนี้น่าเอาเข้าห้องเรียน media literacy — ภาพเดียวที่สร้างจาก AI ทำให้ระดับนายกฯ ต้องออกมาแถลง สะท้อนว่าทักษะ "ตรวจสอบก่อนเชื่อ" ควรเป็น core curriculum ไม่ใช่วิชาเลือก
+**ผู้เชี่ยวชาญด้าน AI:** ค่าใช้จ่ายในการผลิตภาพปลอมคุณภาพระดับนี้ลดลงเร็วกว่าที่เครื่องมือตรวจจับจะตามทัน — แนวทางตรวจจับเชิงเทคนิค (watermark, provenance metadata) ต้องคู่ไปกับการบังคับใช้กฎหมายและการสื่อสารจากภาครัฐ
+**โปรแกรมเมอร์มืออาชีพ:** สำหรับทีมที่ทำ content platform หรือ chat app ของคนไทย ควรเตรียม pipeline ตรวจสอบภาพที่ผู้ใช้อัปโหลดไว้ตั้งแต่ตอนนี้ — มี open-source detector หลายตัว และ standard C2PA (content provenance) เริ่มมาแรงพอให้ integrate ได้

@@ -1,62 +1,56 @@
-# Sources — 2026-11-30
+# Sources — 2027-01-01
 
-Generated: 2026-11-30 (Asia/Bangkok)
-Runtime: WEBFETCH_BLOCKED
+Generated: 2027-01-01 (Asia/Bangkok)
+Runtime: WEBFETCH_BLOCKED (example.com, techcrunch.com, thairath.co.th all ENOTFOUND — session network policy blocks these hosts; only a few trusted domains resolved, so per skill rule the whole runtime is treated as WEBFETCH_BLOCKED and all items are Tier 2)
 Freshness window: rolling 24h (Asia/Bangkok)
-Dedup against: articles/2026-11-29-brief.md (0 URLs loaded — yesterday was an empty-day stub)
+Dedup against: articles/2026-12-31-brief.md (0 URLs loaded — file not found on main; last committed brief is 2026-11-30)
 
-1. **AI ไม่ได้แย่งงานแต่ช่วยสร้างงาน (Gartner forecast: AI nets +1.7M jobs by 2030)**
+1. **AI is coming up with math that even experts find strange**
+   - Publisher: TechCrunch
+   - URL: https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/
+   - Published: URL slug 2026/12/31 (TechCrunch publish-date convention); listed in "site:techcrunch.com AI 2026/12/31" results
+   - FreshnessCheck: ✅ within last 24h via URL slug /2026/12/31/ (TC slugs are publish-date-pinned, not last-modified)
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS (set is empty; yesterday's brief does not exist)
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Citing a New York Times piece, TechCrunch reports OpenAI turned its AI agents loose in the fall to hunt for breakthroughs in math and computer science; critics including Steven Johnson argue most AI "new ideas" are remixes of older ones.
+
+2. **The AI graveyard: a running list of projects and startups that didn't make it**
+   - Publisher: TechCrunch
+   - URL: https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+   - Published: URL slug 2026/12/31
+   - FreshnessCheck: ✅ within last 24h via URL slug /2026/12/31/
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Running list tracking AI shutdowns; the latest entries include vibe-coding startup Anything discontinuing its AI app builder and AI dating app Sitch closing at year's end; the list also notes ChatGPT Classic is set to retire on January 30, 2027.
+
+3. **Nearly 190 new unicorns were minted in 2026 — here they are**
+   - Publisher: TechCrunch
+   - URL: https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/
+   - Published: URL slug 2026/12/31
+   - FreshnessCheck: ✅ within last 24h via URL slug /2026/12/31/
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: Year-end roundup counts nearly 190 new unicorns. AI drove an investor frenzy throughout 2026, with examples including AfterQuery at $3.2 billion and River AI at about $5 billion.
+
+4. **The next wave of fusion power startups promise to do it cheaper and faster**
+   - Publisher: TechCrunch
+   - URL: https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/
+   - Published: URL slug 2026/12/31
+   - FreshnessCheck: ✅ within last 24h via URL slug /2026/12/31/
+   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
+   - Verification: Tier 2 — WebSearch snippet
+   - Summary: AI is being used to speed up fusion power startups. Cambridge Heavy Industries runs 50 to 80 experiments per day on a desktop-scale device.
+
+5. **"อนุทิน" บอกเห็นแล้วจะเป็นลม ภาพ AI ตั้งด่านก่อนขึ้นทางด่วน สั่งรับมือจราจรขาเข้า 2 ม.ค.**
    - Publisher: Thairath
-   - URL: https://www.thairath.co.th/newspaper/2975281
-   - Published: 30 พฤศจิกายน 2569 (ฉบับหนังสือพิมพ์ 04:19 น.)
-   - FreshnessCheck: ✅ within last 24h — Thairath print-edition companion ID 2975276 titled "บุคคลในข่าว 30 พฤศจิกายน 2569" confirms same-day print cycle; snippet confirms 04:19 Thai time publication on 30 Nov.
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS (yesterday was an empty-day stub, zero URLs loaded)
-   - Verification: Tier 2 — WebSearch snippet
-   - Summary: Thairath print column reports Gartner forecast: through 2030 (2573 BE), AI creates ~10.6M new jobs globally vs 8.9M roles disappearing, net ~+1.7M; piece argues AI is adding to employment rather than replacing workers.
-
-2. **Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM**
-   - Publisher: Blognone
-   - URL: https://www.blognone.com/node/152270
-   - Published: 29 พฤศจิกายน 2569
-   - FreshnessCheck: ✅ within last 24h via snippet dating "ลงวันที่ 29 พฤศจิกายน 2026"; Blognone node sequence 152269–152274 all from 28–29 Nov.
+   - URL: https://www.thairath.co.th/news/politic/2981280
+   - Published: 31 Dec 2569 (2026) at 11:27 (per search snippet)
+   - FreshnessCheck: ✅ within last 24h via explicit timestamp "31 Dec 2569 at 11:27"
    - DedupCheck: ✅ URL not in YESTERDAYS_URLS
    - Verification: Tier 2 — WebSearch snippet
-   - Summary: Instagram added an in-DM entry point for Meta's Muse AI agent, letting users call Muse on tasks tied to their Instagram account (e.g. booking a restaurant from a post link, summarizing videos). Feature limited to countries where Muse is live — in Asia currently Singapore and Japan.
-
-3. **เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green**
-   - Publisher: Blognone
-   - URL: https://www.blognone.com/node/152274
-   - Published: 29 พฤศจิกายน 2569
-   - FreshnessCheck: ✅ within last 24h — Blognone node 152274 dated 29 Nov 2026 per search summary.
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet
-   - Summary: Microsoft announced Microsoft Perception at Ignite 2026 — a cybersecurity platform targeted at the agentic AI era, organizing defense into three teams (Red / Blue / Green). Launched from an earlier "Project Perception" pilot into general availability.
-
-4. **Whatever you do with AI, don't use it to secretly record your dates**
-   - Publisher: TechCrunch
-   - URL: https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
-   - Published: November 29, 2026
-   - FreshnessCheck: ✅ within last 24h — URL slug `/2026/11/29/` and snippet both confirm Nov 29 publication (1 day ago from 2026-11-30 Asia/Bangkok).
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet
-   - Summary: TechCrunch report on a man who used the AI transcription app Granola to secretly record dates, then fed the transcripts to Claude to produce a "post-date intelligence report" — a case study in AI-enabled surveillance of intimate conversations.
-
-5. **TechCrunch Mobility: Uber and Nuro enter Waymo's turf**
-   - Publisher: TechCrunch
-   - URL: https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/
-   - Published: November 29, 2026
-   - FreshnessCheck: ✅ within last 24h — URL slug `/2026/11/29/` confirms Nov 29 publication.
-   - DedupCheck: ✅ URL not in YESTERDAYS_URLS
-   - Verification: Tier 2 — WebSearch snippet
-   - Summary: Uber and Nuro have begun road testing driverless Lucid Gravity SUVs, starting with "a couple dozen" vehicles and expanding to hundreds when the commercial robotaxi service launches next year — direct competition with Waymo on its home turf.
+   - Summary: Prime Minister Anutin spoke about a fake AI-generated image showing a checkpoint before an expressway; at a road-safety meeting he ordered the transport ministry to prepare for incoming traffic from 2 January and told officials to push back against false AI-generated news.
 
 ## Dropped
+- (none — all 5 selected candidates passed both filters)
 
-- https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ — Filter A (>24h): "URL slug /2026/11/23/ is 7 days old"
-- https://techcrunch.com/2026/11/28/... (Anthropic Claude sabotage denial coverage, URL unconfirmed) — Filter A (>24h): "/2026/11/28/ is 2 days old"
-- https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html — Filter A (>24h, 10 days); also CNBC not on trusted-sources allow-list
-- https://techcrunch.com/2026/11/12/united-airlines-blocks-ai-agents-from-booking-flights-citing-cybersecurity-risks/ — Filter A (>24h, 18 days)
-- https://explainx.ai/blog/claude-ai-training-opt-out-toggle-missing-claimed-vs-verified-november-2026 — Not on trusted-sources allow-list; Nov 28 Hacker-News-derived aggregator
-- https://www.bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai — Filter A (>24h, 3 days)
-
-> Note: 5 items passed both filters this run. Of ~15 reviewed candidates, ~9 failed Filter A (outside 24h window), 0 failed Filter B (yesterday had empty URL set).
+> Note: 5 items passed both filters this run. All 5 are Tier 2 because WebFetch was blocked for techcrunch.com, thairath.co.th, and the probe host example.com (ENOTFOUND — session network policy). Summaries are strictly paraphrased from WebSearch snippets.
